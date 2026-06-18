@@ -5,6 +5,23 @@ void main() {
   runApp(const TechServiceApp());
 }
 
+class _MainPageState extends State<MainPage> {
+  int paginaAtual = 0;
+
+  final List<Widget> telas = const [
+    HomeScreen(),
+    Clientes(),
+    
+  ];
+
+  void trocarTela(int index){
+    setState(() {
+      paginaAtual = index;
+    });
+}
+}
+
+
 class TechServiceApp extends StatelessWidget {
   const TechServiceApp({super.key});
 
